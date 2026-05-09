@@ -1,33 +1,46 @@
 // lib/core/constants/app_colors.dart
 import 'package:flutter/material.dart';
 
-/// Centralized color palette for the app.
+/// Deep navy + gold dark-mode color palette.
 class AppColors {
   AppColors._();
 
-  // Primary palette — deep indigo
-  static const Color primary = Color(0xFF4F46E5);
-  static const Color primaryLight = Color(0xFFEEF2FF);
-  static const Color primaryDark = Color(0xFF3730A3);
+  // ── Base ─────────────────────────────────────────────────────────────────
+  static const Color navy = Color(0xFF0D1B2A);
+  static const Color navyLight = Color(0xFF162233);
+  static const Color navyElevated = Color(0xFF1E2E42);
 
-  // Surfaces
-  static const Color background = Color(0xFFF8F9FF);
-  static const Color surface = Color(0xFFFFFFFF);
-  static const Color surfaceDark = Color(0xFF1E1B4B);
+  // ── Accent ────────────────────────────────────────────────────────────────
+  static const Color gold = Color(0xFFC9A84C);
+  static const Color goldLight = Color(0xFFE8C96A);
+  static const Color goldDim = Color(0xFF8A6E2F);
 
-  // Priority colors
-  static const Color priorityLow = Color(0xFF22C55E);    // green
-  static const Color priorityMedium = Color(0xFFF59E0B); // amber
-  static const Color priorityHigh = Color(0xFFEF4444);   // red
+  // ── Text ──────────────────────────────────────────────────────────────────
+  static const Color softWhite = Color(0xFFF5F5F0);
+  static const Color textPrimary = Color(0xFFF5F5F0);
+  static const Color textSecondary = Color(0xFF8FA3B8);
+  static const Color textHint = Color(0xFF4A6480);
 
-  // Text
-  static const Color textPrimary = Color(0xFF1E1B4B);
-  static const Color textSecondary = Color(0xFF6B7280);
-  static const Color textHint = Color(0xFFD1D5DB);
+  // ── Surfaces ──────────────────────────────────────────────────────────────
+  static const Color background = navy;
+  static const Color surface = navyLight;
+  static const Color surfaceElevated = navyElevated;
+  static const Color glassBorder = Color(0x33C9A84C); // gold 20%
 
-  // Misc
-  static const Color divider = Color(0xFFE5E7EB);
-  static const Color success = Color(0xFF10B981);
-  static const Color overdue = Color(0xFFDC2626);
-  static const Color cardShadow = Color(0x1A4F46E5);
+  // ── Priority ──────────────────────────────────────────────────────────────
+  static const Color priorityLow = Color(0xFF22C55E);
+  static const Color priorityMedium = Color(0xFFF59E0B);
+  static const Color priorityHigh = Color(0xFFEF4444);
+
+  // ── States ────────────────────────────────────────────────────────────────
+  static const Color success = Color(0xFF22C55E);
+  static const Color overdue = Color(0xFFEF4444);
+  static const Color countdown = Color(0xFFFF6B35); // urgent orange
+  static const Color divider = Color(0x1FC9A84C);   // gold 12%
+  static const Color cardShadow = Color(0x800D1B2A);
+
+  // ── Legacy aliases (keep for backward compat during refactor) ────────────
+  static const Color primary = gold;
+  static const Color primaryLight = Color(0x33C9A84C);
+  static const Color primaryDark = goldDim;
 }

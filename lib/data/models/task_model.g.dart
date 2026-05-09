@@ -20,17 +20,22 @@ class TaskModelAdapter extends TypeAdapter<TaskModel> {
       id: fields[0] as String,
       title: fields[1] as String,
       description: fields[2] as String?,
-      dueDate: fields[3] as DateTime,
+      dueDate: fields[3] as DateTime?,
       priority: fields[4] as Priority,
       isCompleted: fields[5] as bool,
       createdAt: fields[6] as DateTime,
+      dueTimeMinutes: fields[7] as int?,
+      isArchived: fields[8] as bool,
+      archivedReason: fields[9] as String?,
+      notificationIds: (fields[10] as List?)?.cast<int>(),
+      archivedAt: fields[11] as DateTime?,
     );
   }
 
   @override
   void write(BinaryWriter writer, TaskModel obj) {
     writer
-      ..writeByte(7)
+      ..writeByte(12)
       ..writeByte(0)
       ..write(obj.id)
       ..writeByte(1)
@@ -44,7 +49,17 @@ class TaskModelAdapter extends TypeAdapter<TaskModel> {
       ..writeByte(5)
       ..write(obj.isCompleted)
       ..writeByte(6)
-      ..write(obj.createdAt);
+      ..write(obj.createdAt)
+      ..writeByte(7)
+      ..write(obj.dueTimeMinutes)
+      ..writeByte(8)
+      ..write(obj.isArchived)
+      ..writeByte(9)
+      ..write(obj.archivedReason)
+      ..writeByte(10)
+      ..write(obj.notificationIds)
+      ..writeByte(11)
+      ..write(obj.archivedAt);
   }
 
   @override
