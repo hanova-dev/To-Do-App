@@ -1,7 +1,7 @@
-# Daily Tasks — Flutter To-Do App (Phase 1)
+# Daily Tasks — Flutter To-Do App 
 
 A clean, offline-first daily task manager built with Flutter.
-
+[![Download APK](https://img.shields.io/badge/Download-APK-brightgreen?style=for-the-badge&logo=android)](https://github.com/hanova-dev/To-Do-App/releases/latest)
 ---
 
 ## ✨ Features
